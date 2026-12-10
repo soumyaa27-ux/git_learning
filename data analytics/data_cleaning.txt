@@ -1,0 +1,2 @@
+Data cleaning is the process of identifying and correcting errors,inconsistencies,and missing values in a dataset to make it accurate,consistent,and ready for analysis.
+In simple words, Data cleaning means removing unwanted errors and making raw data clean and usable.

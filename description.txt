@@ -1,0 +1,2 @@
+Data Transformation is the process of converting data from one format,structure,or form into another to make it suitable for analysis.
+In simple words, Data transformation means changing raw data into a structured and useful format so that we can analyse it easily.
